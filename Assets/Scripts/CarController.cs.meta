@@ -1,2 +1,15 @@
 fileFormatVersion: 2
 guid: 07b112bed9c713646a5e1a6437d7857b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - frontLeft: {fileID: 5387610762444077869, guid: de6b2803bd93a134197cfb334f030f86, type: 3}
+  - frontRight: {fileID: 8727810815668556556, guid: 6b0d7a204f377ec45b5e184d0329d266, type: 3}
+  - backLeft: {fileID: 4147100848183526714, guid: cb8b09b38845c08428ca537b9f87f423, type: 3}
+  - backRight: {fileID: 2467111552632518806, guid: 5026f6d9726973645a3d74d43e35cbf7, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
